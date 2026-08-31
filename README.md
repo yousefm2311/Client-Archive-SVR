@@ -13,7 +13,7 @@
 
   <br />
 
-  [🇸🇦 قراءة باللغة العربية (Read in Arabic)](README.ar.md)
+  [AR قراءة باللغة العربية (Read in Arabic)](README.ar.md)
 </div>
 
 ---
@@ -55,7 +55,8 @@ Instead of operating as a monolith, this system acts as a **Frontend Interface a
 ### Frontend
 - **Framework:** React 19 + Next.js 15 (App Router)
 - **Styling:** Tailwind CSS (v4) with Custom CSS variables for light/dark theming (globals.css).
-- **State & Forms:** eact-hook-form paired with zod for robust schema validation.
+- **State & Forms:** 
+eact-hook-form paired with zod for robust schema validation.
 
 ### Backend & API
 - **Route Handlers:** Next.js Serverless-style API Routes (/api/archives/*, /api/clients/*, /api/auth/*).
